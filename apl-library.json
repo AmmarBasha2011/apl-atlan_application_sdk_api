@@ -1,20 +1,20 @@
 {
-  "name": "atlan_application_sdk_api",
-  "package": "atlan-application-sdk-api",
-  "version": "1.0.0",
-  "title": "مكتبة atlan_application_sdk_api — مكتبة application_sdk للغة APL للغة APL",
-  "description": "مكتبة application_sdk للغة APL. كلمات عربية للغة APL تلف حزمة application_sdk.",
-  "entry": "atlan_application_sdk_api_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "atlan-application-sdk-api"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "atlan_application_sdk_api"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-atlan_application_sdk_api"
+ "name": "atlan_application_sdk_api",
+ "package": "atlan-application-sdk-api",
+ "version": "1.0.0",
+ "title": "مكتبة atlan_application_sdk_api للغة APL",
+ "description": "مكتبة application_sdk للغة APL. كلمات عربية للغة APL تلف حزمة application_sdk.",
+ "entry": "atlan_application_sdk_api_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "atlan-application-sdk-api"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "atlan_application_sdk_api"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-atlan_application_sdk_api"
 }
